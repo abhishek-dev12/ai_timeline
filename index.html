@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#14223d" />
+    <meta
+      name="description"
+      content="Cycle through the history of artificial intelligence. Discover 193 milestones, the people behind them and the original papers."
+    />
+    <title>AI Timeline — A ride through AI history</title>
+    <link rel="icon" href="./mark.svg" />
+    <!-- Keep the first frame independent of Three.js and the web fonts. -->
+    <style>
+      #loading {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: grid;
+        justify-items: center;
+        align-content: center;
+        color: #fff3db;
+        background: radial-gradient(ellipse at 50% 45%, #233e60, #101f37 60%, #091528);
+        font:
+          500 14px/1.5 system-ui,
+          sans-serif;
+      }
+      #loading .orbit {
+        position: relative;
+        display: grid;
+        place-items: center;
+        width: 92px;
+        height: 92px;
+        border-radius: 50%;
+        background: #10203999;
+        box-shadow:
+          0 0 48px #ffbd6420,
+          inset 0 0 0 1px #ffdc9533;
+      }
+      #loading .orbit::before {
+        content: '';
+        position: absolute;
+        inset: -1px;
+        border-radius: inherit;
+        background: conic-gradient(transparent 18%, #f69848 78%, #fff2bf);
+        mask: radial-gradient(closest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+        animation: orbit-turn 1.05s linear infinite;
+      }
+      @keyframes orbit-turn {
+        to {
+          transform: rotate(1turn);
+        }
+      }
+      #loading strong {
+        margin: 18px 0 4px;
+        font-size: 28px;
+        letter-spacing: -0.04em;
+      }
+      #loading span {
+        color: #cad8ea;
+      }
+      #loading a {
+        color: #ffda90;
+        margin-top: 12px;
+        text-decoration: underline;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #loading .orbit::before {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loading" role="status" aria-live="polite">
+      <div class="orbit" aria-hidden="true"><img src="./mark.svg" width="46" height="40" alt="" /></div>
+      <strong>AI Timeline</strong>
+      <span id="loadingMessage">Loading your ride…</span>
+      <a href="" id="retry" hidden>Reload</a>
+    </div>
+    <noscript
+      ><style>
+        #loadingMessage {
+          display: none;
+        }
+      </style>
+      <p
+        style="
+          position: fixed;
+          bottom: 15%;
+          width: 100%;
+          z-index: 1001;
+          text-align: center;
+          color: white;
+        "
+      >
+        Enable JavaScript to explore AI Timeline.
+      </p></noscript
+    >
+    <script>
+      // A failed or stalled module download should leave a way to retry.
+      setTimeout(() => {
+        const message = document.getElementById('loadingMessage')
+        if (!message) return
+        message.textContent = 'The ride is taking longer than expected.'
+        const retry = document.getElementById('retry')
+        retry.hidden = false
+        retry.href = location.href
+        retry.onclick = (event) => {
+          event.preventDefault()
+          location.reload()
+        }
+      }, 15000)
+    </script>
+    <main id="ride" inert>
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <canvas id="world" aria-hidden="true"></canvas>
+      <div id="veil"></div>
+      <header>
+        <a class="brand" href="#16" aria-label="AI Timeline, return to the beginning"
+          ><img src="./mark.svg" alt="" />AI Timeline</a
+        >
+        <div class="actions">
+          <button
+            id="majorIndex"
+            class="glass circle"
+            aria-label="Major breakthroughs"
+            title="Major breakthroughs"
+          >
+            <i data-lucide="star"></i>
+          </button>
+          <button id="index" class="glass" aria-label="Milestone index">
+            <i data-lucide="list"></i><span>Milestone index</span>
+          </button>
+          <button
+            id="audio"
+            class="glass circle"
+            aria-label="Turn music on"
+            aria-keyshortcuts="M"
+            aria-pressed="false"
+            title="Turn music on (M)"
+          >
+            <i data-lucide="music-2"></i
+            ><span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </button>
+          <button id="help" class="glass circle" aria-label="Ride guide" title="Ride guide">
+            <i data-lucide="circle-help"></i>
+          </button>
+        </div>
+      </header>
+      <section id="story" aria-live="polite" aria-atomic="true">
+        <div class="eyebrow" id="milestoneEra"></div>
+        <h1 id="milestoneDate"></h1>
+        <h2 id="milestoneTitle"></h2>
+        <button class="cta" id="explore" type="button" aria-haspopup="dialog" aria-controls="panel">
+          <i data-lucide="book-open"></i> Explore milestone <i data-lucide="arrow-up-right"></i>
+        </button>
+        <div id="waypoint"><span id="distance"></span><i></i><span id="to"></span></div>
+      </section>
+      <button id="checkpoint" aria-label="Open the milestone arch"></button>
+      <button id="roadmark" aria-label="Open the milestone on the road"></button>
+      <aside id="guide" aria-label="Ride companion">
+        <div id="speech" role="status" aria-atomic="true">
+          <button id="dismiss" aria-label="Dismiss fact"><i data-lucide="x"></i></button>
+          <small><i data-lucide="sparkles"></i> Did you know?</small>
+          <div id="fact"></div>
+          <button id="factLink">Read the story <i data-lucide="arrow-up-right"></i></button>
+        </div>
+        <button id="companion" aria-label="Show milestone fact" aria-expanded="true">
+          <svg viewBox="0 0 136 122" aria-hidden="true">
+            <defs>
+              <linearGradient id="enamel" x2=".2" y2="1">
+                <stop stop-color="#fff" />
+                <stop offset=".5" stop-color="#ffedc6" />
+                <stop offset="1" stop-color="#c07f34" />
+              </linearGradient>
+              <linearGradient id="metal" x2="0" y2="1">
+                <stop stop-color="#fffbaa" />
+                <stop offset=".48" stop-color="#ffa62f" />
+                <stop offset="1" stop-color="#994021" />
+              </linearGradient>
+              <radialGradient id="visor" cx=".36" cy=".08" r=".89">
+                <stop stop-color="#447385" />
+                <stop offset=".45" stop-color="#14324b" />
+                <stop offset="1" stop-color="#060921" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="69" cy="113" rx="18" ry="3" fill="#65ffff" opacity=".6" />
+            <g class="bot" stroke="#362640" stroke-width="2">
+              <path d="M68 35V14" stroke="#f9bd62" stroke-width="4" />
+              <circle cx="68" cy="12" r="6" fill="#ff9e29" />
+              <circle cx="66" cy="10" r="2.5" fill="#fff" stroke="none" />
+              <g fill="url(#metal)">
+                <path d="M37 53Q6 40 9 54T38 69Z" />
+                <path d="M96 51Q135 35 126 52T98 69Z" />
+                <rect x="49" y="82" width="40" height="21" rx="10" />
+              </g>
+              <rect x="23" y="27" width="91" height="66" rx="32" fill="url(#enamel)" />
+              <rect x="31" y="37" width="70" height="47" rx="23" fill="url(#visor)" />
+              <path d="M42 48q12-10 35-6" stroke="#97aebe" opacity=".7" stroke-width="3" fill="none" />
+              <g class="eyes" fill="#80ffff" stroke="none">
+                <rect x="46" y="51" rx="5" width="10" height="19" />
+                <rect x="76" y="51" rx="5" width="10" height="19" />
+              </g>
+              <path d="M61 70q5 6 10 0" fill="none" stroke="#80ffff" stroke-linecap="round" />
+              <ellipse cx="109" cy="62" rx="8" ry="14" fill="url(#metal)" />
+              <path d="M59 99h20" stroke="#78ffff" stroke-width="4" stroke-linecap="round" />
+            </g>
+          </svg>
+        </button>
+      </aside>
+      <div id="keys">
+        <span id="mobileDistance"></span
+        ><span class="kbd"><kbd>W</kbd><kbd>S</kbd> or <kbd>↑</kbd><kbd>↓</kbd></span
+        ><span class="touch">Swipe to ride</span
+        ><span class="mouse"><i data-lucide="mouse"></i> Scroll to ride</span>
+      </div>
+      <nav aria-label="Timeline controls">
+        <div id="speed">
+          <i data-lucide="bike"></i>
+          <div><strong id="pace">0</strong><small>km/h</small></div>
+        </div>
+        <div id="track">
+          <div id="ticks"></div>
+          <div id="years"></div>
+          <div id="cursor"></div>
+          <input
+            id="scrubber"
+            type="range"
+            min="0"
+            step="1"
+            value="0"
+            aria-label="Ride to a milestone"
+          />
+          <output id="preview" hidden></output>
+        </div>
+        <div class="count">
+          <div><b id="number">001</b> / <span id="length"></span></div>
+          <small>Milestone</small>
+        </div>
+      </nav>
+    </main>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

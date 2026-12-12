@@ -1,0 +1,407 @@
+{
+  "1301.3781": {
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "submitted": "16 Jan 2013",
+    "credited": "Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean"
+  },
+  "1312.5602": {
+    "title": "Playing Atari with Deep Reinforcement Learning",
+    "submitted": "19 Dec 2013",
+    "credited": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, Martin Riedmiller"
+  },
+  "1312.6114": {
+    "title": "Auto-Encoding Variational Bayes",
+    "submitted": "20 Dec 2013",
+    "credited": "Diederik P Kingma, Max Welling"
+  },
+  "1406.2661": {
+    "title": "Generative Adversarial Networks",
+    "submitted": "10 Jun 2014",
+    "credited": "Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio"
+  },
+  "1409.0473": {
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "submitted": "1 Sep 2014",
+    "credited": "Dzmitry Bahdanau, Kyunghyun Cho, Yoshua Bengio"
+  },
+  "1409.3215": {
+    "title": "Sequence to Sequence Learning with Neural Networks",
+    "submitted": "10 Sep 2014",
+    "credited": "Ilya Sutskever, Oriol Vinyals, Quoc V. Le"
+  },
+  "1412.5567": {
+    "title": "Deep Speech: Scaling up end-to-end speech recognition",
+    "submitted": "17 Dec 2014",
+    "credited": "Awni Hannun, Carl Case, Jared Casper, Bryan Catanzaro, Greg Diamos, Erich Elsen, Ryan Prenger, Sanjeev Satheesh, Shubho Sengupta, Adam Coates, Andrew Y. Ng"
+  },
+  "1412.6980": {
+    "title": "Adam: A Method for Stochastic Optimization",
+    "submitted": "22 Dec 2014",
+    "credited": "Diederik P. Kingma, Jimmy Ba"
+  },
+  "1502.03167": {
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "submitted": "11 Feb 2015",
+    "credited": "Sergey Ioffe, Christian Szegedy"
+  },
+  "1607.06450": {
+    "title": "Layer Normalization",
+    "submitted": "21 Jul 2016",
+    "credited": "Jimmy Lei Ba, Jamie Ryan Kiros, Geoffrey E. Hinton"
+  },
+  "1503.03585": {
+    "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+    "submitted": "12 Mar 2015",
+    "credited": "Jascha Sohl-Dickstein, Eric A. Weiss, Niru Maheswaranathan, Surya Ganguli"
+  },
+  "1505.04597": {
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "submitted": "18 May 2015",
+    "credited": "Olaf Ronneberger, Philipp Fischer, Thomas Brox"
+  },
+  "1506.01497": {
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "submitted": "4 Jun 2015",
+    "credited": "Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun"
+  },
+  "1506.02640": {
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "submitted": "8 Jun 2015",
+    "credited": "Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi"
+  },
+  "1512.03385": {
+    "title": "Deep Residual Learning for Image Recognition",
+    "submitted": "10 Dec 2015",
+    "credited": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun"
+  },
+  "1609.02907": {
+    "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+    "submitted": "9 Sep 2016",
+    "credited": "Thomas N. Kipf, Max Welling"
+  },
+  "1710.10903": {
+    "title": "Graph Attention Networks",
+    "submitted": "30 Oct 2017",
+    "credited": "Petar Veličković, Guillem Cucurull, Arantxa Casanova, Adriana Romero, Pietro Liò, Yoshua Bengio"
+  },
+  "1609.03499": {
+    "title": "WaveNet: A Generative Model for Raw Audio",
+    "submitted": "12 Sep 2016",
+    "credited": "Aaron van den Oord, Sander Dieleman, Heiga Zen, Karen Simonyan, Oriol Vinyals, Alex Graves, Nal Kalchbrenner, Andrew Senior, Koray Kavukcuoglu"
+  },
+  "1609.08144": {
+    "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+    "submitted": "26 Sep 2016",
+    "credited": "Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V. Le, Mohammad Norouzi et al."
+  },
+  "1701.06538": {
+    "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+    "submitted": "23 Jan 2017",
+    "credited": "Noam Shazeer, Azalia Mirhoseini, Krzysztof Maziarz, Andy Davis, Quoc Le, Geoffrey Hinton, Jeff Dean"
+  },
+  "2101.03961": {
+    "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+    "submitted": "11 Jan 2021",
+    "credited": "William Fedus, Barret Zoph, Noam Shazeer"
+  },
+  "2401.04088": {
+    "title": "Mixtral of Experts",
+    "submitted": "8 Jan 2024",
+    "credited": "Albert Q. Jiang, Alexandre Sablayrolles, Antoine Roux, Arthur Mensch, Blanche Savary et al."
+  },
+  "1706.03741": {
+    "title": "Deep reinforcement learning from human preferences",
+    "submitted": "12 Jun 2017",
+    "credited": "Paul Christiano, Jan Leike, Tom B. Brown, Miljan Martic, Shane Legg, Dario Amodei"
+  },
+  "1909.08593": {
+    "title": "Fine-Tuning Language Models from Human Preferences",
+    "submitted": "18 Sep 2019",
+    "credited": "Daniel M. Ziegler, Nisan Stiennon, Jeffrey Wu, Tom B. Brown, Alec Radford, Dario Amodei, Paul Christiano, Geoffrey Irving"
+  },
+  "1706.03762": {
+    "title": "Attention Is All You Need",
+    "submitted": "12 Jun 2017",
+    "credited": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin"
+  },
+  "1707.06347": {
+    "title": "Proximal Policy Optimization Algorithms",
+    "submitted": "20 Jul 2017",
+    "credited": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov"
+  },
+  "1712.01815": {
+    "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+    "submitted": "5 Dec 2017",
+    "credited": "David Silver, Thomas Hubert, Julian Schrittwieser, Ioannis Antonoglou, Matthew Lai, Arthur Guez, Marc Lanctot, Laurent Sifre, Dharshan Kumaran, Thore Graepel, Timothy Lillicrap, Karen Simonyan, Demis Hassabis"
+  },
+  "1802.05365": {
+    "title": "Deep contextualized word representations",
+    "submitted": "15 Feb 2018",
+    "credited": "Matthew E. Peters, Mark Neumann, Mohit Iyyer, Matt Gardner, Christopher Clark, Kenton Lee, Luke Zettlemoyer"
+  },
+  "1803.09010": {
+    "title": "Datasheets for Datasets",
+    "submitted": "23 Mar 2018",
+    "credited": "Timnit Gebru, Jamie Morgenstern, Briana Vecchione, Jennifer Wortman Vaughan, Hanna Wallach, Hal Daumé III, Kate Crawford"
+  },
+  "1810.04805": {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "submitted": "11 Oct 2018",
+    "credited": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova"
+  },
+  "1907.11692": {
+    "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+    "submitted": "26 Jul 2019",
+    "credited": "Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, Veselin Stoyanov"
+  },
+  "1812.04948": {
+    "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+    "submitted": "12 Dec 2018",
+    "credited": "Tero Karras, Samuli Laine, Timo Aila"
+  },
+  "1910.10683": {
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "submitted": "23 Oct 2019",
+    "credited": "Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, Peter J. Liu"
+  },
+  "1911.08265": {
+    "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+    "submitted": "19 Nov 2019",
+    "credited": "Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert, Karen Simonyan, Laurent Sifre, Simon Schmitt, Arthur Guez, Edward Lockhart, Demis Hassabis, Thore Graepel, Timothy Lillicrap, David Silver"
+  },
+  "2001.08361": {
+    "title": "Scaling Laws for Neural Language Models",
+    "submitted": "23 Jan 2020",
+    "credited": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei"
+  },
+  "2005.11401": {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "submitted": "22 May 2020",
+    "credited": "Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, Sebastian Riedel, Douwe Kiela"
+  },
+  "2005.14165": {
+    "title": "Language Models are Few-Shot Learners",
+    "submitted": "28 May 2020",
+    "credited": "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan et al."
+  },
+  "2006.11239": {
+    "title": "Denoising Diffusion Probabilistic Models",
+    "submitted": "19 Jun 2020",
+    "credited": "Jonathan Ho, Ajay Jain, Pieter Abbeel"
+  },
+  "2009.03300": {
+    "title": "Measuring Massive Multitask Language Understanding",
+    "submitted": "7 Sep 2020",
+    "credited": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, Jacob Steinhardt"
+  },
+  "2010.11929": {
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "submitted": "22 Oct 2020",
+    "credited": "Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg Heigold, Sylvain Gelly, Jakob Uszkoreit, Neil Houlsby"
+  },
+  "2102.12092": {
+    "title": "Zero-Shot Text-to-Image Generation",
+    "submitted": "24 Feb 2021",
+    "credited": "Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec Radford, Mark Chen, Ilya Sutskever"
+  },
+  "2204.06125": {
+    "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+    "submitted": "13 Apr 2022",
+    "credited": "Aditya Ramesh, Prafulla Dhariwal, Alex Nichol, Casey Chu, Mark Chen"
+  },
+  "2103.00020": {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "submitted": "26 Feb 2021",
+    "credited": "Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, Ilya Sutskever"
+  },
+  "2106.09685": {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "submitted": "17 Jun 2021",
+    "credited": "Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen"
+  },
+  "2305.14314": {
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "submitted": "23 May 2023",
+    "credited": "Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer"
+  },
+  "2107.03374": {
+    "title": "Evaluating Large Language Models Trained on Code",
+    "submitted": "7 Jul 2021",
+    "credited": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto et al."
+  },
+  "2108.07258": {
+    "title": "On the Opportunities and Risks of Foundation Models",
+    "submitted": "16 Aug 2021",
+    "credited": "Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora et al."
+  },
+  "2112.10752": {
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "submitted": "20 Dec 2021",
+    "credited": "Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer"
+  },
+  "2201.11903": {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "submitted": "28 Jan 2022",
+    "credited": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, Denny Zhou"
+  },
+  "2203.02155": {
+    "title": "Training language models to follow instructions with human feedback",
+    "submitted": "4 Mar 2022",
+    "credited": "Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright et al."
+  },
+  "2203.15556": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "submitted": "29 Mar 2022",
+    "credited": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai et al."
+  },
+  "2204.02311": {
+    "title": "PaLM: Scaling Language Modeling with Pathways",
+    "submitted": "5 Apr 2022",
+    "credited": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, Maarten Bosma, Gaurav Mishra et al."
+  },
+  "2205.14135": {
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "submitted": "27 May 2022",
+    "credited": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré"
+  },
+  "2210.03629": {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "submitted": "6 Oct 2022",
+    "credited": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao"
+  },
+  "2212.04356": {
+    "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "submitted": "6 Dec 2022",
+    "credited": "Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey, Ilya Sutskever"
+  },
+  "2212.08073": {
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "submitted": "15 Dec 2022",
+    "credited": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion et al."
+  },
+  "2302.13971": {
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "submitted": "27 Feb 2023",
+    "credited": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin, Edouard Grave, Guillaume Lample"
+  },
+  "2307.09288": {
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "submitted": "18 Jul 2023",
+    "credited": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi et al."
+  },
+  "2407.21783": {
+    "title": "The Llama 3 Herd of Models",
+    "submitted": "31 Jul 2024",
+    "credited": "Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian et al."
+  },
+  "2303.08774": {
+    "title": "GPT-4 Technical Report",
+    "submitted": "15 Mar 2023",
+    "credited": "OpenAI, Josh Achiam, Steven Adler, Sandhini Agarwal, Lama Ahmad et al."
+  },
+  "2304.02643": {
+    "title": "Segment Anything",
+    "submitted": "5 Apr 2023",
+    "credited": "Alexander Kirillov, Eric Mintun, Nikhila Ravi, Hanzi Mao, Chloe Rolland, Laura Gustafson, Tete Xiao, Spencer Whitehead, Alexander C. Berg, Wan-Yen Lo, Piotr Dollár, Ross Girshick"
+  },
+  "2305.18290": {
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "submitted": "29 May 2023",
+    "credited": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, Chelsea Finn"
+  },
+  "2307.15818": {
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "submitted": "28 Jul 2023",
+    "credited": "Anthony Brohan, Noah Brown, Justice Carbajal, Yevgen Chebotar, Xi Chen et al."
+  },
+  "2309.06180": {
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "submitted": "12 Sep 2023",
+    "credited": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica"
+  },
+  "2310.06770": {
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "submitted": "10 Oct 2023",
+    "credited": "Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan"
+  },
+  "2312.00752": {
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "submitted": "1 Dec 2023",
+    "credited": "Albert Gu, Tri Dao"
+  },
+  "2312.11805": {
+    "title": "Gemini: A Family of Highly Capable Multimodal Models",
+    "submitted": "19 Dec 2023",
+    "credited": "Gemini Team Google: Rohan Anil, Sebastian Borgeaud, Jean-Baptiste Alayrac, Jiahui Yu, Radu Soricut et al."
+  },
+  "2403.04132": {
+    "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+    "submitted": "7 Mar 2024",
+    "credited": "Wei-Lin Chiang, Lianmin Zheng, Ying Sheng, Anastasios Nikolas Angelopoulos, Tianle Li, Dacheng Li, Hao Zhang, Banghua Zhu, Michael Jordan, Joseph E. Gonzalez, Ion Stoica"
+  },
+  "2405.15793": {
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "submitted": "6 May 2024",
+    "credited": "John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, Ofir Press"
+  },
+  "2412.19437": {
+    "title": "DeepSeek-V3 Technical Report",
+    "submitted": "27 Dec 2024",
+    "credited": "DeepSeek-AI, Aixin Liu, Bei Feng, Bing Xue, Bingxuan Wang et al."
+  },
+  "2501.12948": {
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "submitted": "22 Jan 2025",
+    "credited": "DeepSeek-AI, Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song et al."
+  },
+  "2402.03300": {
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "submitted": "5 Feb 2024",
+    "credited": "Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y.K. Li, Y. Wu, Daya Guo"
+  },
+  "2503.14734": {
+    "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+    "submitted": "18 Mar 2025",
+    "credited": "NVIDIA: Johan Bjorck, Fernando Castañeda, Nikita Cherniadev, Xingye Da, Runyu Ding et al."
+  },
+  "2503.20020": {
+    "title": "Gemini Robotics: Bringing AI into the Physical World",
+    "submitted": "25 Mar 2025",
+    "credited": "Gemini Robotics Team, Saminda Abeyruwan, Joshua Ainslie, Jean-Baptiste Alayrac, Montserrat Gonzalez Arenas et al."
+  },
+  "2506.13131": {
+    "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+    "submitted": "16 Jun 2025",
+    "credited": "Alexander Novikov, Ngân Vũ, Marvin Eisenberger, Emilien Dupont, Po-Sen Huang et al."
+  },
+  "2505.09388": {
+    "title": "Qwen3 Technical Report",
+    "submitted": "14 May 2025",
+    "credited": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui et al."
+  },
+  "2506.09985": {
+    "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+    "submitted": "11 Jun 2025",
+    "credited": "Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Russell Howes et al."
+  },
+  "2507.06261": {
+    "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",
+    "submitted": "7 Jul 2025",
+    "credited": "Gheorghe Comanici, Eric Bieber, Mike Schaekermann, Ice Pasupat, Noveen Sachdeva et al."
+  },
+  "2507.20534": {
+    "title": "Kimi K2: Open Agentic Intelligence",
+    "submitted": "28 Jul 2025",
+    "credited": "Kimi Team · Yifan Bai, Yiping Bao, Y. Charles, Cheng Chen, Guanduo Chen et al."
+  },
+  "2402.15391": {
+    "title": "Genie: Generative Interactive Environments",
+    "submitted": "23 Feb 2024",
+    "credited": "Jake Bruce, Michael Dennis, Ashley Edwards, Jack Parker-Holder, Yuge Shi et al."
+  },
+  "2609.19969": {
+    "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+    "submitted": "17 Sep 2026",
+    "credited": "DeepSeek-AI: Anyi Xu, B. Li, Bangcai Lin, Bing Xue, BingCheng Xian et al."
+  }
+}

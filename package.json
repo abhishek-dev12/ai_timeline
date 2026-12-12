@@ -1,0 +1,26 @@
+{
+  "name": "ai-timeline",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./ && node scripts/portable.js",
+    "preview": "vite preview",
+    "test": "node --test",
+    "format": "prettier --write index.html src scripts test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "A three-dimensional cycling tour through the history of AI",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/outfit": "^5.3.1",
+    "lucide": "^1.91.0",
+    "three": "^0.187.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "vite": "^8.4.2"
+  }
+}
